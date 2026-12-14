@@ -5,16 +5,6 @@
   JavaScript · React · Node.js · Python · Kotlin · GDScript
 </p>
 
-## 🚀 Öne çıkan projeler
-
-| Proje | Açıklama |
-|---|---|
-| [Senfoni](https://github.com/Eyupaln/Senfoni) | JavaScript projesi |
-| [zoltyqr](https://github.com/Eyupaln/zoltyqr) | QR restoran projesi |
-| [TapBoard](https://github.com/Eyupaln/TapBoard-Mern-Project) | MERN yığınıyla geliştirilen proje |
-| [Lupos](https://github.com/Eyupaln/Lupos) | JavaScript projesi |
-| [hide-of-piton](https://github.com/Eyupaln/hide-of-piton) | GDScript ile oyun |
-
 ## 🛠️ Teknolojiler
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
