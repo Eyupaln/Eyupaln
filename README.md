@@ -1,8 +1,8 @@
-<h1 align="center">Merhaba, ben Eyyüp 👋</h1>
+<h1 align="center">Merhaba, ben Eyyüp </h1>
 
 <p align="center">
   Bilgisayar Mühendisliği öğrencisi · Yaparak öğreniyorum<br>
-  JavaScript · React · Node.js · Python · Kotlin · GDScript
+  JavaScript · React · Node.js · Python · Kotlin 
 </p>
 
 ## 🛠️ Teknolojiler
@@ -13,7 +13,7 @@
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Godot](https://img.shields.io/badge/-Godot-478CBF?logo=godotengine&logoColor=white)
+
 
 ## 📊 İstatistikler
 
