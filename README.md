@@ -1,7 +1,7 @@
 <h1 align="center">Merhaba, ben Eyyüp </h1>
 
 <p align="center">
-  Bilgisayar Mühendisliği öğrencisi · Yaparak öğreniyorum<br>
+  Bilgisayar Mühendisliği öğrencisi  <br>
   JavaScript · React · Node.js · Python · Kotlin 
 </p>
 
